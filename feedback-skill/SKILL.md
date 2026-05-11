@@ -1,6 +1,6 @@
 ---
 name: feedback-skill
-description: End-of-session feedback extractor that captures reusable, actionable corrections, preferences, and learnings into FEEDBACK.md. Use when the user explicitly asks to save, extract, write, or persist feedback from the current conversation (e.g., /feedback-skill, "save feedback", "extract feedback"). Do not run for general discussion about feedback systems unless the user asks to create/update FEEDBACK.md. Always use this when triggered — even for short sessions where only one or two corrections were made.
+description: End-of-session feedback extractor that captures reusable, actionable corrections, preferences, and learnings into FEEDBACK.md. Use when the user explicitly asks to save, extract, write, or persist feedback/learnings from the current conversation, including /feedback-skill, "save feedback", "extract feedback", "extract session learnings", "save what I taught you", or "what did I teach you today?" Do not run for general discussion about feedback systems unless the user asks to create/update FEEDBACK.md. Always use this when triggered — even for short sessions where only one or two corrections were made.
 ---
 
 # Feedback Skill
